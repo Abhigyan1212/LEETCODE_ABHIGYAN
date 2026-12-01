@@ -226,6 +226,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2390-removing-stars-from-a-string) |
+| [3360-stone-removal-game](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/3360-stone-removal-game) |
 ## Binary Search
 |  |
 | ------- |
@@ -279,6 +280,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2409-count-days-spent-together](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2409-count-days-spent-together) |
+| [3360-stone-removal-game](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/3360-stone-removal-game) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Quicksort
