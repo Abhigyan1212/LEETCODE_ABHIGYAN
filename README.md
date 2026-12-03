@@ -8,6 +8,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0046-permutations](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0046-permutations) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0414-third-maximum-number](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0414-third-maximum-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -422,4 +423,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0014-longest-common-prefix) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
