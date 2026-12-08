@@ -259,6 +259,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0326-power-of-three) |
@@ -300,6 +301,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0070-climbing-stairs) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0338-counting-bits](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0338-counting-bits) |
 | [1025-divisor-game](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1025-divisor-game) |
@@ -432,4 +434,8 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0046-permutations) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
