@@ -129,6 +129,7 @@
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2000-reverse-prefix-of-word](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2000-reverse-prefix-of-word) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2390-removing-stars-from-a-string) |
@@ -200,6 +201,7 @@
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -309,6 +311,7 @@
 | [0338-counting-bits](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0338-counting-bits) |
 | [1025-divisor-game](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1025-divisor-game) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Brainteaser
 |  |
 | ------- |
