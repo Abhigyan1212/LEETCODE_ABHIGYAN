@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0046-permutations](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0046-permutations) |
@@ -172,6 +173,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0088-merge-sorted-array) |
 | [0541-reverse-string-ii](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0541-reverse-string-ii) |
@@ -203,6 +205,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0011-container-with-most-water) |
 | [0860-lemonade-change](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0860-lemonade-change) |
 | [0942-di-string-match](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0942-di-string-match) |
 | [0976-largest-perimeter-triangle](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0976-largest-perimeter-triangle) |
