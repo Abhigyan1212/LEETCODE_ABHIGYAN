@@ -193,6 +193,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0094-binary-tree-inorder-traversal) |
 | [0844-backspace-string-compare](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0844-backspace-string-compare) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -464,4 +465,16 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/2104-sum-of-subarray-ranges) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
