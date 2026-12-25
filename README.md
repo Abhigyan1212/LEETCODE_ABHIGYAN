@@ -489,4 +489,5 @@
 |  |
 | ------- |
 | [1114-print-in-order](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1114-print-in-order) |
+| [1195-fizz-buzz-multithreaded](https://github.com/Abhigyan1212/LEETCODE_ABHIGYAN/tree/master/1195-fizz-buzz-multithreaded) |
 <!---LeetCode Topics End-->
